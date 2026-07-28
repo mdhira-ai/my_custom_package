@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from my-custom-package!")
+    print("Hello, you are using v1.0.1")
