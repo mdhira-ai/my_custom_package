@@ -1,0 +1,18 @@
+[project]
+name = "my-custom-package"
+version = "1.0.0"
+description = "my-custom-package"
+readme = "README.md"
+authors = [
+    { name = "MD HABIBOR RAHMAN HIRA", email = "68804057+mdhira-ai@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+]
+
+[project.scripts]
+my-custom-package = "my_custom_package:main"
+
+[build-system]
+requires = ["uv_build>=0.11.29,<0.12.0"]
+build-backend = "uv_build"
